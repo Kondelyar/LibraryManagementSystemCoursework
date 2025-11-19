@@ -1,0 +1,10 @@
+# Visual Studio / .NET
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pdb
+*.suo
+# Папки та файли бази даних
+*.mdf
+*.ldf

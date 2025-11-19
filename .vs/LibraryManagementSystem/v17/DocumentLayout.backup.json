@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\study\\3 \u043A\u0443\u0440\u0441\\\u0431\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\librarymanagementsystem\\librarymanagementsystem\\forms\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\categoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\categoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\categoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\categoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\loansform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\readersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\readersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\readersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\readersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\authorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\authorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\authorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\authorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\categoriesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\categoriesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\categoriesform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\categoriesform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\booksform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\booksform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\database\\databasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\loansform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\loansform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\readersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\readersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\forms\\authorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\forms\\authorsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\librarymanagementsystem\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{42B992D3-B607-4776-A9BB-1EF0514BCE39}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 639,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoansForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:06:22.046Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:56:35.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\BooksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:56:22.244Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\BooksForm.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:58:26.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReadersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReadersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:24:34.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:07:39.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\CategoriesForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\CategoriesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:53:58.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoansForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\LoansForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\LoansForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:25:47.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:54:07.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReadersForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReadersForm.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:53:08.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthorsForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:00:54.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\AuthorsForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\AuthorsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:53:49.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReportsForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:05:02.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriesForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\CategoriesForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\CategoriesForm.Designer.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAswIoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:07:53.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.resx",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\MainForm.resx",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.resx",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T16:03:40.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAFkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:57:03.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoriesForm.resx",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.resx",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\CategoriesForm.resx",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\CategoriesForm.resx",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\CategoriesForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T16:28:53.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BooksForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\BooksForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\BooksForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\BooksForm.Designer.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAcwDsBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:58:34.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\MainForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:56:55.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:50:28.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DatabaseManager.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\DataBase\\DatabaseManager.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\DataBase\\DatabaseManager.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\DataBase\\DatabaseManager.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\DataBase\\DatabaseManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:46:53.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\packages.config",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\packages.config",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\packages.config",
+              "RelativeToolTip": "LibraryManagementSystem\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T22:31:23.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\App.config",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\App.config",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\App.config",
+              "RelativeToolTip": "LibraryManagementSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-09T13:50:39.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:50:25.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoansForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\LoansForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\LoansForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\LoansForm.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAIwIwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:06:27.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReportsForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReportsForm.Designer.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwEgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:05:09.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Properties\\Resources.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T21:33:04.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthorsForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\AuthorsForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\AuthorsForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\AuthorsForm.Designer.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAswKYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:59:49.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ReadersForm.Designer.cs",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Forms\\ReadersForm.Designer.cs",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Forms\\ReadersForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Forms\\ReadersForm.Designer.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAswOsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:53:08.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Properties\\Settings.settings",
+              "ToolTip": "C:\\study\\3 \u043A\u0443\u0440\u0441\\\u0411\u0430\u0437\u0438 \u0434\u0430\u043D\u0438\u0445\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\Settings.settings",
+              "RelativeToolTip": "LibraryManagementSystem\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-11-09T14:13:49.804Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 46,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 37,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
